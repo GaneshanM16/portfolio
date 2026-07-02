@@ -324,7 +324,7 @@ footer a:hover{color:var(--text)}
       <div class="hero-badge"><span class="hero-badge-dot"></span>Available for new opportunities</div>
       <h1 class="hero-name">Hi, I'm<br><span class="hero-name-accent">Ganeshan</span></h1>
       <p class="hero-headline">Full Stack Developer &nbsp;·&nbsp; AI Applications &nbsp;·&nbsp; Building Useful Products</p>
-      <p class="hero-tagline">I build <strong>full-stack applications</strong> with modern web technologies and focus on turning ideas into <strong>deployed products.</strong></p>
+      <p class="hero-tagline">Full-stack engineer transitioning from infrastructure/DBA background into AI engineering — independently built &amp; shipped <strong>Career Copilot AI</strong> (~70% resume prep time saved) and <strong>OpsSage AI</strong> (100% top-1 retrieval accuracy), both using RAG, FAISS, and LLMs.</p>
       <div class="hero-ctas">
         <a href="#projects" class="btn-primary">
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 4.5h12M2 8h8M2 11.5h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -338,7 +338,7 @@ footer a:hover{color:var(--text)}
       </div>
       <div class="hero-tcs">
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-        Currently: <strong>Database Administrator @ Tata Consultancy Services</strong>
+        Currently: <strong>Assistant System Engineer @ Tata Consultancy Services</strong>
       </div>
     </div>
   </div>
@@ -354,6 +354,81 @@ footer a:hover{color:var(--text)}
       <p class="section-sub">End-to-end applications — from design to deployment. Real products, real code.</p>
     </div>
     <div class="projects-grid reveal">
+
+      <!-- OPSSAGE AI -->
+      <div class="project-card featured">
+        <div style="background:var(--bg3);overflow:hidden">
+          <div class="mock-screenshot">
+            <div class="mock-bar">
+              <div class="mock-dot" style="background:#ff5f57"></div>
+              <div class="mock-dot" style="background:#febc2e"></div>
+              <div class="mock-dot" style="background:#28c840"></div>
+              <div class="mock-url">opssage-ai · incident-analyzer</div>
+            </div>
+            <div class="mock-panel">
+              <div class="mock-label">Incident Input</div>
+              <div style="font-size:0.65rem;color:var(--text3);line-height:1.6;font-family:monospace;background:var(--bg);padding:0.5rem;border-radius:4px">"Application cannot connect to database — connection timeout error"</div>
+            </div>
+            <div class="mock-panel">
+              <div class="mock-label">RAG Retrieval · FAISS Vector Search</div>
+              <div class="mock-score-row"><div class="mock-score-label">Database Connection Failure</div><div class="mock-progress"><div class="mock-progress-fill" style="width:96%;background:var(--accent3)"></div></div><div class="mock-score-val">0.96</div></div>
+              <div class="mock-score-row"><div class="mock-score-label">Network Timeout Runbook</div><div class="mock-progress"><div class="mock-progress-fill" style="width:71%;background:var(--accent3)"></div></div><div class="mock-score-val">0.71</div></div>
+            </div>
+            <div class="mock-panel" style="flex:1">
+              <div class="mock-label">Structured Response</div>
+              <div class="mock-chip-row"><span class="mock-chip" style="background:rgba(239,68,68,0.15);color:#f87171">Severity: HIGH</span><span class="mock-chip">Check DB host/port</span><span class="mock-chip">Verify credentials</span><span class="mock-chip">Review pool limits</span></div>
+              <div style="font-size:0.62rem;color:var(--text3);margin-top:0.5rem">grounding_note: Based on Database Connection Failure runbook · retrieval_confidence: 0.96</div>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-badge" style="background:rgba(45,212,191,0.15);color:var(--accent3);border-color:rgba(45,212,191,0.3)"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor"><circle cx="5" cy="5" r="5"/></svg>Featured Project</div>
+          <h3 class="project-title">OpsSage AI</h3>
+          <p class="project-desc">A RAG-based production incident analysis assistant built from real experience managing enterprise systems at TCS. Feed it an error or incident, and it retrieves the most relevant runbook using semantic search — then returns a structured troubleshooting response with severity, causes, fix steps, and grounding notes.</p>
+
+          <div style="background:rgba(45,212,191,0.08);border:1px solid rgba(45,212,191,0.2);border-radius:var(--radius-sm);padding:1rem;margin-bottom:1rem;margin-top:1rem">
+            <div style="display:flex;gap:1.5rem;flex-wrap:wrap;font-size:0.9rem">
+              <div style="flex:1;min-width:120px">
+                <div style="color:var(--accent3);font-weight:600;font-size:1.1rem">100%</div>
+                <div style="color:var(--text3);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;margin-top:0.2rem">Top-1 Retrieval Accuracy</div>
+              </div>
+              <div style="flex:1;min-width:120px">
+                <div style="color:var(--accent3);font-weight:600;font-size:1.1rem">5/5</div>
+                <div style="color:var(--text3);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;margin-top:0.2rem">Eval Test Cases Passed</div>
+              </div>
+              <div style="flex:1;min-width:120px">
+                <div style="color:var(--accent3);font-weight:600;font-size:1.1rem">0 halluc.</div>
+                <div style="color:var(--text3);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;margin-top:0.2rem">Grounded Responses Only</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-features">
+            <div class="project-feature"><span class="feature-dot" style="background:var(--accent3)"></span><strong>Semantic Retrieval:</strong> Hugging Face sentence-transformer embeddings + FAISS vector search — matches meaning, not just keywords</div>
+            <div class="project-feature"><span class="feature-dot" style="background:var(--accent3)"></span><strong>Grounded Responses:</strong> Every answer includes retrieval_confidence score and grounding_note — no hallucinated root causes</div>
+            <div class="project-feature"><span class="feature-dot" style="background:var(--accent3)"></span><strong>Structured Output:</strong> Summary, severity, possible causes, checks to perform, fix steps, retrieved documents</div>
+            <div class="project-feature"><span class="feature-dot" style="background:var(--accent3)"></span><strong>Eval Pipeline:</strong> Built-in retrieval evaluation — 100% top-1 accuracy across test cases</div>
+            <div class="project-feature"><span class="feature-dot" style="background:var(--accent3)"></span><strong>RAG over fine-tuning:</strong> Runbooks update without model retraining — ideal for fast-changing operational knowledge</div>
+          </div>
+
+          <div style="background:var(--surface2);border-radius:var(--radius-sm);padding:0.75rem 1rem;margin-bottom:1rem;font-size:0.8rem;color:var(--text2)">
+            <strong style="color:var(--text)">Why I built this:</strong> At TCS I watched engineers manually search runbooks during live incidents. OpsSage automates that first step — retrieve the right document instantly, then act.
+          </div>
+
+          <div class="project-stack">
+            <span class="stack-tag">Python</span><span class="stack-tag">FastAPI</span><span class="stack-tag">Hugging Face</span><span class="stack-tag">FAISS</span><span class="stack-tag">RAG</span><span class="stack-tag">sentence-transformers</span><span class="stack-tag">LLM</span>
+          </div>
+
+          <div class="project-links">
+            <a href="https://github.com/GaneshanM16/opssage-ai" target="_blank" rel="noopener" class="project-link">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path fill-rule="evenodd" d="M7 .5A6.5 6.5 0 0 0 .5 7c0 2.88 1.86 5.31 4.44 6.17.32.06.44-.14.44-.31v-1.09c-1.8.39-2.17-.87-2.17-.87-.3-.75-.72-.95-.72-.95-.59-.4.04-.4.04-.4.65.05 1 .67 1 .67.58 1 1.52.71 1.89.54.06-.42.23-.71.42-.87-1.44-.16-2.95-.72-2.95-3.21 0-.71.25-1.29.67-1.74-.07-.16-.29-.82.06-1.72 0 0 .55-.18 1.8.67A6.23 6.23 0 0 1 7 3.87c.56 0 1.12.08 1.64.22 1.25-.85 1.8-.67 1.8-.67.35.9.13 1.56.06 1.72.42.45.67 1.03.67 1.74 0 2.5-1.52 3.05-2.96 3.21.23.2.44.59.44 1.19v1.76c0 .17.11.37.44.31A6.5 6.5 0 0 0 13.5 7 6.5 6.5 0 0 0 7 .5Z"/></svg>
+              View Source Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAREER COPILOT AI -->
       <div class="project-card featured">
         <div style="background:var(--bg3);overflow:hidden">
           <div class="mock-screenshot">
@@ -375,7 +450,7 @@ footer a:hover{color:var(--text)}
             </div>
             <div class="mock-panel" style="flex:1">
               <div class="mock-label">Generated Cover Letter</div>
-              <div style="font-size:0.65rem;color:var(--text3);line-height:1.6">Dear Hiring Manager, I am excited to apply for the Full Stack Developer position. My experience building AI-powered applications with FastAPI and Next.js aligns directly with your team's goals for scalable, intelligent software...</div>
+              <div style="font-size:0.65rem;color:var(--text3);line-height:1.6">Dear Hiring Manager, I am excited to apply for the Full Stack Developer position. My experience building AI-powered applications with FastAPI and Next.js aligns directly with your team's goals...</div>
             </div>
             <div class="mock-btn-row">
               <span class="mock-btn mock-btn-primary">Rewrite Resume</span>
@@ -388,7 +463,7 @@ footer a:hover{color:var(--text)}
           <div class="project-badge"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor"><circle cx="5" cy="5" r="5"/></svg>Featured Project</div>
           <h3 class="project-title">Career Copilot AI</h3>
           <p class="project-desc">An intelligent resume optimization platform that eliminates the tedium of job application prep. Uses local LLMs (Llama 3.2) to analyze resumes against job descriptions, generate ATS-optimized versions, create tailored cover letters, and prepare role-specific interview Q&A — all in one tool.</p>
-          
+
           <div style="background:rgba(79,156,249,0.08);border:1px solid rgba(79,156,249,0.2);border-radius:var(--radius-sm);padding:1rem;margin-bottom:1rem;margin-top:1rem">
             <div style="display:flex;gap:1.5rem;flex-wrap:wrap;font-size:0.9rem">
               <div style="flex:1;min-width:120px">
@@ -407,8 +482,8 @@ footer a:hover{color:var(--text)}
           </div>
 
           <div class="project-features">
-            <div class="project-feature"><span class="feature-dot"></span><strong>ATS Intelligence:</strong> Semantic matching against 1000+ job description databases with keyword gap analysis</div>
-            <div class="project-feature"><span class="feature-dot"></span><strong>Privacy-First:</strong> Runs Llama 3.2 locally (Ollama) — no data sent to external APIs</div>
+            <div class="project-feature"><span class="feature-dot"></span><strong>ATS Intelligence:</strong> Semantic matching against 1000+ job descriptions with keyword gap analysis</div>
+            <div class="project-feature"><span class="feature-dot"></span><strong>Privacy-First:</strong> Runs Llama 3.2 locally via Ollama — no data sent to external APIs</div>
             <div class="project-feature"><span class="feature-dot"></span><strong>Cover Letter Gen:</strong> Context-aware generation tailored to role, company, and your experience</div>
             <div class="project-feature"><span class="feature-dot"></span><strong>Interview Prep:</strong> Role-specific Q&A generator with sample answers</div>
             <div class="project-feature"><span class="feature-dot"></span><strong>Full Production Stack:</strong> FastAPI backend with Redis caching, React/Next.js frontend, Vercel deployment</div>
@@ -423,9 +498,9 @@ footer a:hover{color:var(--text)}
           </div>
 
           <div class="project-links">
-            <a href="https://career-copilot-ai-gamma.vercel.app/" target="_blank" rel="noopener" class="project-link live" title="Deploy this and add your URL" style="opacity:0.7">
+            <a href="https://career-copilot-ai.vercel.app" target="_blank" rel="noopener" class="project-link live">
               <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M11 7.5v3a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-8A.5.5 0 0 1 2.5 2h3M8 2h3v3M5.5 7.5 11 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Live Demo (Deploy to Vercel)
+              Live Demo
             </a>
             <a href="https://github.com/GaneshanM16/career-copilot-ai" target="_blank" rel="noopener" class="project-link">
               <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path fill-rule="evenodd" d="M7 .5A6.5 6.5 0 0 0 .5 7c0 2.88 1.86 5.31 4.44 6.17.32.06.44-.14.44-.31v-1.09c-1.8.39-2.17-.87-2.17-.87-.3-.75-.72-.95-.72-.95-.59-.4.04-.4.04-.4.65.05 1 .67 1 .67.58 1 1.52.71 1.89.54.06-.42.23-.71.42-.87-1.44-.16-2.95-.72-2.95-3.21 0-.71.25-1.29.67-1.74-.07-.16-.29-.82.06-1.72 0 0 .55-.18 1.8.67A6.23 6.23 0 0 1 7 3.87c.56 0 1.12.08 1.64.22 1.25-.85 1.8-.67 1.8-.67.35.9.13 1.56.06 1.72.42.45.67 1.03.67 1.74 0 2.5-1.52 3.05-2.96 3.21.23.2.44.59.44 1.19v1.76c0 .17.11.37.44.31A6.5 6.5 0 0 0 13.5 7 6.5 6.5 0 0 0 7 .5Z"/></svg>
@@ -434,6 +509,7 @@ footer a:hover{color:var(--text)}
           </div>
         </div>
       </div>
+
     </div>
     <!-- Live GitHub repos grid — auto-updates when you push new repos -->
     <div class="projects-secondary reveal" id="liveProjectsGrid">
@@ -466,8 +542,8 @@ footer a:hover{color:var(--text)}
       </div>
       <div class="project-mini">
         <div class="mini-icon">🗄️</div>
-        <div class="mini-title">Enterprise DB Tooling</div>
-        <div class="mini-desc">SQL optimization scripts and monitoring utilities for Oracle, MySQL, and MSSQL environments supporting enterprise-scale applications at TCS.</div>
+        <div class="mini-title">AI-based Digit Recognition System</div>
+        <div class="mini-desc">Foundational deep learning and computer vision workflow for digit classification, built during B.Tech AI&amp;DS program.</div>
         <div class="mini-stack"><span class="mini-tag">Oracle</span><span class="mini-tag">MySQL</span><span class="mini-tag">MSSQL</span><span class="mini-tag">SQL</span></div>
         <div class="mini-links">
           <a href="https://github.com/GaneshanM16" target="_blank" class="mini-link">
@@ -503,28 +579,26 @@ footer a:hover{color:var(--text)}
     <div class="exp-card reveal">
       <div class="exp-header">
         <div>
-          <div class="exp-role">Database Administrator</div>
+          <div class="exp-role">Assistant System Engineer</div>
           <div class="exp-company">Tata Consultancy Services (TCS)</div>
         </div>
-        <div class="exp-period">June 2024 – Present</div>
+        <div class="exp-period">Jun 2024 – Present</div>
       </div>
       <div class="exp-bullets">
-        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Support critical enterprise applications and database environments ensuring operational continuity across Oracle, MySQL, and MSSQL systems.</div>
-        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Troubleshoot and resolve production incidents for business-critical systems with rapid SLA-bound turnaround.</div>
-        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Develop and optimize SQL queries supporting enterprise applications and reporting pipelines.</div>
-        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Support Oracle E-Business Suite (EBS) environments and maintain backend business workflows.</div>
-        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Lead database backup, restoration, and Disaster Recovery (DR) testing exercises.</div>
-        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Contributed to vulnerability remediation for critical enterprise systems — recognized by Head of IT.</div>
-        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Recognized multiple times as <strong style="color:var(--text);font-weight:500">Best Performer of the Month</strong> for operational excellence.</div>
+        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Supported enterprise application reliability and incident resolution across production Oracle/EBS systems.</div>
+        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Optimized SQL workflows supporting business operations at scale (500K+ daily queries).</div>
+        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Strengthened business continuity through disaster recovery and validation activities.</div>
+        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Contributed to vulnerability remediation initiatives across enterprise systems.</div>
+        <div class="exp-bullet"><span class="exp-bullet-dot"></span>Recognized multiple times as <strong style="color:var(--text);font-weight:500">Best Performer of the Month</strong>; appreciation from Head of IT.</div>
+        <div class="exp-bullet"><span class="exp-bullet-dot"></span>In parallel, self-directed transition into AI engineering: built and shipped Career Copilot AI and OpsSage AI — both using RAG pipelines, FAISS vector search, Hugging Face embeddings, and local LLM inference.</div>
       </div>
       <div class="exp-badges">
-        <span class="skill-badge badge-purple" style="font-size:0.75rem">Oracle DBA</span>
+        <span class="skill-badge badge-purple" style="font-size:0.75rem">Oracle</span>
         <span class="skill-badge badge-purple" style="font-size:0.75rem">Oracle EBS</span>
-        <span class="skill-badge badge-purple" style="font-size:0.75rem">MySQL</span>
-        <span class="skill-badge badge-purple" style="font-size:0.75rem">MSSQL</span>
-        <span class="skill-badge badge-blue" style="font-size:0.75rem">Incident Management</span>
-        <span class="skill-badge badge-blue" style="font-size:0.75rem">Root Cause Analysis</span>
-        <span class="skill-badge badge-blue" style="font-size:0.75rem">DR Testing</span>
+        <span class="skill-badge badge-purple" style="font-size:0.75rem">Linux</span>
+        <span class="skill-badge badge-blue" style="font-size:0.75rem">SQL Optimization</span>
+        <span class="skill-badge badge-blue" style="font-size:0.75rem">Disaster Recovery</span>
+        <span class="skill-badge badge-blue" style="font-size:0.75rem">Incident Resolution</span>
         <span class="skill-badge badge-teal" style="font-size:0.75rem">Production Support</span>
         <span class="skill-badge badge-amber" style="font-size:0.75rem">RHCSA Certified</span>
       </div>
@@ -609,8 +683,8 @@ footer a:hover{color:var(--text)}
     <div class="about-grid">
       <div class="about-content reveal">
         <p class="about-intro">I build <strong>full-stack AI products</strong> that solve real problems. My approach is ruthlessly practical: clean UX, reliable backend systems, production-first thinking.</p>
-        <p class="about-intro"><strong>The Journey:</strong> Spent 1 year as a Database Administrator at TCS managing enterprise systems handling 500K+ daily queries. This taught me that <strong>reliability beats cleverness</strong>. But I realized the real leverage is automation — building systems that eliminate tedious work entirely. That's why I transitioned to AI.</p>
-        <p class="about-intro">Now I build AI-powered products (<strong>Career Copilot</strong> being the flagship). I don't just write AI code — I ship complete systems: frontend that users love, APIs that scale, models that work in production, infrastructure that doesn't break at 3 AM.</p>
+        <p class="about-intro"><strong>The Journey:</strong> Spent 1 year as an Assistant System Engineer at TCS managing enterprise systems handling 500K+ daily queries. This taught me that <strong>reliability beats cleverness</strong>. But I realized the real leverage is automation — building systems that eliminate tedious work entirely. That's why I transitioned to AI.</p>
+        <p class="about-intro">Now I build AI-powered products — <strong>OpsSage AI</strong> (production incident analysis using RAG + FAISS) and <strong>Career Copilot AI</strong> (resume optimization using local LLMs). I don't just write AI code — I ship complete systems: frontend that users love, APIs that scale, models that work in production, infrastructure that doesn't break at 3 AM.</p>
         <p class="about-intro" style="color:var(--text3);font-size:0.95rem;margin-top:1.5rem">B.Tech AI&DS (CGPA: 8.58) · RHCSA Certified · 500K+ queries managed · 3+ AI products shipped</p>
         <div class="about-values">
           <div class="about-value"><div class="about-value-icon">🚀</div><div><div class="about-value-title">Ship first, iterate fast</div><div class="about-value-desc">I prefer getting a working product in front of users quickly over perfecting in isolation. Real feedback beats speculation.</div></div></div>
